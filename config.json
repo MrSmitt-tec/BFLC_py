@@ -1,0 +1,8 @@
+{
+    "blaze_port": 9946,
+    "fesl_port": 18300,
+    "require_auth": false,
+    "auto_create": false,
+    "heartbeat_timeout": 30,
+    "max_servers": 100
+}

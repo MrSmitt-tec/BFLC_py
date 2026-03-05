@@ -1,0 +1,14 @@
+{
+    "testuser": {
+        "password": "ecd71870d1963316a97e3ac3408c9835ad8cf0f3c1bc703527c30265534f75ae",
+        "persona_id": 1001,
+        "email": "test@example.com",
+        "created": "2026-03-04T22:25:51.206694"
+    },
+    "admin": {
+        "password": "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+        "persona_id": 1000,
+        "email": "admin@localhost",
+        "created": "2026-03-04T22:25:51.206694"
+    }
+}
